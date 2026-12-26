@@ -128,4 +128,4 @@ Ein zweiter Durchlauf wird abgewiesen, solange noch einer läuft.
 
 ## Lizenz
 
-MIT
+GNU General Public License v3.0 (GPL-3.0), siehe LICENSE
