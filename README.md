@@ -1,5 +1,7 @@
 # Lutarym Slideshow Card
 
+![Lutarym Slideshow Card](docs/Slideshow.png)
+
 **Deutsch** · [English](README.en.md) · [Français](README.fr.md) · [日本語](README.ja.md)
 
 Lovelace Card für Bilderslideshows mit automatischem Verfallsdatum.
