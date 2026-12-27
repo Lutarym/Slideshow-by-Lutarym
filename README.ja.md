@@ -128,4 +128,4 @@ Home Assistant の `shell_command` は 60 秒で中断されます。低速な�
 
 ## ライセンス
 
-MIT
+GNU General Public License v3.0 (GPL-3.0)、LICENSE を参照。
