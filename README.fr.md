@@ -128,4 +128,4 @@ Une seconde exécution est refusée tant qu'une autre est en cours.
 
 ## Licence
 
-MIT
+GNU General Public License v3.0 (GPL-3.0), voir LICENSE.
