@@ -1,10 +1,10 @@
 /*
- * Lutarym Slideshow Card
+ * Slideshow by Lutarym
  * Lovelace Card fuer Bilderslideshows mit Verfallsdatum im Dateinamen.
- * https://github.com/Lutarym/slideshow-by-Lutarym
+ * https://github.com/Lutarym/Slideshow-by-Lutarym
  */
 
-const LUTARYM_VERSION = "1.1.0";
+const LUTARYM_VERSION = "1.1.1";
 
 // Bildliste turnusmaessig neu holen: die von Home Assistant erzeugten URLs
 // sind signiert und laufen nach 24 Stunden ab.
@@ -509,7 +509,7 @@ class LutarymSlideshowCard extends HTMLElement {
       this._bildZeigen();
       this._slideshowStarten();
     } catch (fehler) {
-      console.error("Lutarym Slideshow:", fehler);
+      console.error("Slideshow by Lutarym:", fehler);
       // Vorhandenes Bild stehen lassen, damit ein kurzer Aussetzer nichts loescht
       if (this._bilder.length === 0) this._hinweisZeigen("error");
     } finally {
@@ -814,10 +814,10 @@ if (typeof window !== "undefined") {
   if (!window.customCards.some((k) => k.type === "lutarym-slideshow-card")) {
     window.customCards.push({
       type: "lutarym-slideshow-card",
-      name: "Lutarym Slideshow",
+      name: "Slideshow by Lutarym",
       description: lutarymText(null, "card_desc"),
       preview: false,
-      documentationURL: "https://github.com/Lutarym/slideshow-by-Lutarym"
+      documentationURL: "https://github.com/Lutarym/Slideshow-by-Lutarym"
     });
   }
   console.info(

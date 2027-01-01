@@ -1,4 +1,4 @@
-# Lutarym Slideshow Card
+# Slideshow by Lutarym
 
 [Deutsch](README.md) · **English** · [Français](README.fr.md) · [日本語](README.ja.md)
 
@@ -19,7 +19,7 @@ In the "Share" field enter only the name of the shared folder, without backslash
 ### HACS
 
 1. HACS → Frontend → Custom Repositories
-2. URL: `https://github.com/Lutarym/slideshow-by-Lutarym`
+2. URL: `https://github.com/Lutarym/Slideshow-by-Lutarym`
 3. Category: Lovelace
 4. Install and restart Home Assistant
 
@@ -36,7 +36,7 @@ frontend:
 
 ## Card in the dashboard
 
-In the dashboard editor choose "Add card" → Lutarym Slideshow.
+In the dashboard editor choose "Add card" → Slideshow by Lutarym.
 
 Every setting is configured through the UI. The card itself shows nothing but the image.
 

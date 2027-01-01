@@ -1,4 +1,4 @@
-# Lutarym Slideshow Card
+# Slideshow by Lutarym
 
 [Deutsch](README.md) · [English](README.en.md) · **Français** · [日本語](README.ja.md)
 
@@ -19,7 +19,7 @@ Dans le champ « Partage », saisissez uniquement le nom du dossier partagé, sa
 ### HACS
 
 1. HACS → Frontend → Dépôts personnalisés
-2. URL : `https://github.com/Lutarym/slideshow-by-Lutarym`
+2. URL : `https://github.com/Lutarym/Slideshow-by-Lutarym`
 3. Catégorie : Lovelace
 4. Installer et redémarrer Home Assistant
 
@@ -36,7 +36,7 @@ frontend:
 
 ## Carte dans le tableau de bord
 
-Dans l'éditeur du tableau de bord, choisissez « Ajouter une carte » → Lutarym Slideshow.
+Dans l'éditeur du tableau de bord, choisissez « Ajouter une carte » → Slideshow by Lutarym.
 
 Tous les réglages se font via l'interface. La carte elle-même n'affiche que l'image.
 

@@ -1,4 +1,4 @@
-# Lutarym Slideshow Card
+# Slideshow by Lutarym
 
 [Deutsch](README.md) · [English](README.en.md) · [Français](README.fr.md) · **日本語**
 
@@ -19,7 +19,7 @@ NAS の共有フォルダーを、ネットワークストレージ (メディ�
 ### HACS
 
 1. HACS → フロントエンド → カスタムリポジトリ
-2. URL: `https://github.com/Lutarym/slideshow-by-Lutarym`
+2. URL: `https://github.com/Lutarym/Slideshow-by-Lutarym`
 3. カテゴリー: Lovelace
 4. インストール後、Home Assistant を再起動
 
@@ -36,7 +36,7 @@ frontend:
 
 ## ダッシュボードへの追加
 
-ダッシュボードの編集画面で「カードを追加」→ Lutarym Slideshow を選びます。
+ダッシュボードの編集画面で「カードを追加」→ Slideshow by Lutarym を選びます。
 
 設定はすべて UI から行います。カード自体には画像だけが表示されます。
 

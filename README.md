@@ -1,6 +1,6 @@
-# Lutarym Slideshow Card
+# Slideshow by Lutarym
 
-![Lutarym Slideshow Card](docs/Slideshow.png)
+![Slideshow by Lutarym](docs/Slideshow.png)
 
 **Deutsch** · [English](README.en.md) · [Français](README.fr.md) · [日本語](README.ja.md)
 
@@ -21,7 +21,7 @@ Beim Feld "Freigabe" gehört nur der Name des freigegebenen Ordners hinein, ohne
 ### HACS
 
 1. HACS → Frontend → Custom Repositories
-2. URL: `https://github.com/Lutarym/slideshow-by-Lutarym`
+2. URL: `https://github.com/Lutarym/Slideshow-by-Lutarym`
 3. Kategorie: Lovelace
 4. Installieren und HA neu starten
 
@@ -38,7 +38,7 @@ frontend:
 
 ## Card im Dashboard
 
-Im Dashboard-Editor "Card hinzufügen" → Lutarym Slideshow.
+Im Dashboard-Editor "Card hinzufügen" → Slideshow by Lutarym.
 
 Alle Einstellungen werden über die UI konfiguriert. Die Card selbst zeigt ausschließlich das Bild.
 

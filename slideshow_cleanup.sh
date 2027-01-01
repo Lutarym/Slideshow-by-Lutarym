@@ -1,5 +1,5 @@
 #!/bin/sh
-# Lutarym Slideshow Cleanup
+# Slideshow by Lutarym Cleanup
 #
 # Verschiebt oder loescht Bilder, deren Datum im Dateinamen (DD.MM.YYYY) abgelaufen ist.
 # Ein Bild wird an seinem Datum noch angezeigt und erst am Folgetag aussortiert.
